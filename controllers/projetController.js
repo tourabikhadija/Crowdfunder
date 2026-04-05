@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import projet from '../models/projet.js';
+import Projet from '../models/projet.js';
 
 
 export const creatProjet = async (req, res) => {
